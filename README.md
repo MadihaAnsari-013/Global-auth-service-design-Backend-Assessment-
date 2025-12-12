@@ -6,7 +6,7 @@ This document outlines the system design and implementation plan for the Global 
 The design prioritizes scalability, security, and isolation between projects via multi-tenancy. We assume the service will handle high traffic, potentially from 10+ projects, and include features like token-based auth, session management, and role permissions.
 
 ### 1. High-Level Architecture Diagram  
-![High-Level Architecture](diagrams/architecture.png)  
+![High-Level Architecture]
 *Client apps (ShopCardd, OMS, DMS, Courier) → API Gateway → Global Auth Service backed by PostgreSQL + Redis + Kafka*
 
 **Key Components:**
@@ -28,7 +28,7 @@ The design prioritizes scalability, security, and isolation between projects via
 
 ### 2. Database Schema & Multi-Tenancy Strategy  
 
-![Database ER Diagram](diagrams/er-diagram.png)
+![Database ER Diagram]
 
 **Multi-Tenancy Approach (Most Critical Part):**
 - Shared database, shared schema
