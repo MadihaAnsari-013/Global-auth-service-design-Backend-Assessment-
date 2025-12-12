@@ -5,6 +5,8 @@ This document outlines the system design and implementation plan for the Global 
 
 The design prioritizes scalability, security, and isolation between projects via multi-tenancy. We assume the service will handle high traffic, potentially from 10+ projects, and include features like token-based auth, session management, and role permissions.
 
+---
+
 ### 1. High-Level Architecture Diagram  
 ![High-Level Architecture]
 *Client apps (ShopCardd, OMS, DMS, Courier) → API Gateway → Global Auth Service backed by PostgreSQL + Redis + Kafka*
@@ -96,7 +98,7 @@ The design prioritizes scalability, security, and isolation between projects via
 - Kubernetes manifests + CI/CD  
 - Monitoring (Prometheus + Grafana dashboards)
 
-Scales effortlessly to 50+ projects – just add more pods and horizontal DB sharding later if needed.
+---
 
 **Diagrams**  
 - [Architecture Diagram]
