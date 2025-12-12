@@ -67,6 +67,8 @@ The design prioritizes scalability, security, and isolation between projects via
 - Brute-force protection → 5 failed logins → 15 min lockout per email/IP
 - Rate limiting at gateway → 100 req/min per API key
 - Circuit breaker on external calls
+  
+---
 
 ### 4. Roadmap – Micro-Steps 
 
@@ -103,5 +105,3 @@ Scales effortlessly to 50+ projects – just add more pods and horizontal DB sha
 **Full Detailed PDF**  
 → [Global Auth Service Design.pdf]
 
-Ready to discuss or jump into implementation.ResponseClient App e.g., ShopCarddAPI GatewayClient App e.g., OMSClient App e.g., DMSGlobal Auth ServicePostgreSQL DBRedis CacheKafka Queue
-This diagram shows how multiple apps connect securely, with data isolation enforced at the service level.
